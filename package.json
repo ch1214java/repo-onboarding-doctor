@@ -1,0 +1,42 @@
+{
+  "name": "repo-onboarding-doctor",
+  "version": "1.0.0",
+  "description": "A fast CLI that scans a repo for onboarding gaps before new contributors get stuck.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "repo-onboarding-doctor": "./dist/cli.js",
+    "repo-doctor": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "npm run build && npm test",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "developer-tools",
+    "onboarding",
+    "cli",
+    "repository",
+    "diagnostics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@11.11.0",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
